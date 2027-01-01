@@ -1,6 +1,4 @@
 # PasesIMSS
-# Pases IMSS
-
 Aplicación para calcular los minutos de pase usados y disponibles por quincena, según tu horario de trabajo en el IMSS.
 
 ## Funciones
